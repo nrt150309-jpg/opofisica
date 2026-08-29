@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://opofisica.es/sitemap.xml

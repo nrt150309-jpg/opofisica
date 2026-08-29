@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preparación física para oposiciones de seguridad — OpoFísica</title>
+<meta name="description" content="Plan de entrenamiento, técnica por prueba y material recomendado para preparar el examen físico de oposiciones.">
+<link rel="canonical" href="https://opofisica.es/preparacion-fisica/index.html">
+<style>
+/* =========================================================
+   OpoFísica — hoja de estilos base
+   Mobile-first, sin dependencias externas, carga rápida.
+   ========================================================= */
+
+:root {
+  --navy: #14213d;
+  --navy-light: #1f2f57;
+  --gold: #d98e04;
+  --gold-light: #fff4e0;
+  --bg: #ffffff;
+  --bg-alt: #f6f7fb;
+  --text: #1a1a1a;
+  --text-muted: #5a5f6d;
+  --border: #e3e5ec;
+  --radius: 10px;
+  --max-w: 1100px;
+  --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-head: Georgia, "Times New Roman", serif;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.6;
+  font-size: 17px;
+}
+
+img { max-width: 100%; display: block; }
+
+a { color: var(--navy); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+h1, h2, h3, h4 {
+  font-family: var(--font-head);
+  color: var(--navy);
+  line-height: 1.25;
+  margin: 1.4em 0 0.5em;
+}
+h1 { font-size: 2rem; margin-top: 0; }
+h2 { font-size: 1.5rem; border-bottom: 2px solid var(--gold-light); padding-bottom: .3rem; }
+h3 { font-size: 1.15rem; }
+
+p { margin: 0 0 1em; }
+
+.container {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+/* ---------- Header / nav ---------- */
+.site-header {
+  background: var(--navy);
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+.site-header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+}
+.logo {
+  color: #fff;
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: 1.35rem;
+  letter-spacing: .02em;
+}
+.logo span { color: var(--gold); }
+
+.nav-toggle {
+  display: block;
+  background: none;
+  border: 1px solid rgba(255,255,255,.4);
+  color: #fff;
+  font-size: 1rem;
+  padding: .4rem .7rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.main-nav {
+  display: none;
+  position: absolute;
+  top: 64px;
+  left: 0;
+  right: 0;
+  background: var(--navy-light);
+  border-top: 1px solid rgba(255,255,255,.15);
+}
+.main-nav.open { display: block; }
+.main-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: .5rem 0;
+}
+.main-nav li { border-bottom: 1px solid rgba(255,255,255,.08); }
+.main-nav a {
+  display: block;
+  color: #f1f2f6;
+  padding: .85rem 1.25rem;
+}
+.main-nav a:hover { background: rgba(255,255,255,.06); text-decoration: none; }
+
+@media (min-width: 860px) {
+  .nav-toggle { display: none; }
+  .main-nav {
+    display: block;
+    position: static;
+    background: none;
+    border-top: none;
+  }
+  .main-nav ul { display: flex; gap: .25rem; padding: 0; }
+  .main-nav li { border-bottom: none; }
+  .main-nav a { padding: .5rem .7rem; font-size: .95rem; border-radius: 6px; }
+}
+
+/* ---------- Breadcrumbs ---------- */
+.breadcrumbs {
+  font-size: .85rem;
+  color: var(--text-muted);
+  padding: .9rem 0;
+}
+.breadcrumbs a { color: var(--text-muted); }
+
+/* ---------- Hero ---------- */
+.hero {
+  background: linear-gradient(180deg, var(--navy) 0%, var(--navy-light) 100%);
+  color: #fff;
+  padding: 3rem 0 2.5rem;
+}
+.hero h1 { color: #fff; font-size: 2.2rem; max-width: 22ch; }
+.hero p.lead { color: #d9dcea; max-width: 55ch; font-size: 1.1rem; }
+.hero .updated { color: var(--gold); font-size: .85rem; text-transform: uppercase; letter-spacing: .06em; }
+
+.btn {
+  display: inline-block;
+  background: var(--gold);
+  color: var(--navy);
+  font-weight: 700;
+  padding: .7rem 1.3rem;
+  border-radius: 7px;
+  margin-top: .5rem;
+}
+.btn:hover { text-decoration: none; opacity: .92; }
+.btn.secondary {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,.5);
+  color: #fff;
+}
+
+/* ---------- Cards / grid ---------- */
+.grid {
+  display: grid;
+  gap: 1.1rem;
+  grid-template-columns: 1fr;
+  margin: 1.5rem 0;
+}
+@media (min-width: 640px) { .grid.cols-2 { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 860px) { .grid.cols-4 { grid-template-columns: repeat(4,1fr); } .grid.cols-3 { grid-template-columns: repeat(3,1fr); } }
+
+.card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.3rem;
+  background: var(--bg);
+  transition: box-shadow .15s ease, transform .15s ease;
+}
+.card:hover { box-shadow: 0 6px 18px rgba(20,33,61,.08); transform: translateY(-2px); }
+.card h3 { margin-top: 0; }
+.card .tag {
+  display: inline-block;
+  font-size: .72rem;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: var(--gold);
+  font-weight: 700;
+  margin-bottom: .4rem;
+}
+.card p { color: var(--text-muted); font-size: .95rem; margin-bottom: 0; }
+
+/* ---------- Sections ---------- */
+section.block { padding: 2.5rem 0; }
+section.block.alt { background: var(--bg-alt); }
+
+/* ---------- Tables ---------- */
+table { width: 100%; border-collapse: collapse; margin: 1.2rem 0; font-size: .95rem; }
+th, td { text-align: left; padding: .6rem .7rem; border-bottom: 1px solid var(--border); }
+th { background: var(--bg-alt); color: var(--navy); }
+
+/* ---------- Callouts / panels ---------- */
+.panel {
+  background: var(--gold-light);
+  border-left: 4px solid var(--gold);
+  padding: 1rem 1.2rem;
+  border-radius: 6px;
+  margin: 1.4rem 0;
+}
+.panel.info { background: var(--bg-alt); border-left-color: var(--navy); }
+.source-note { font-size: .82rem; color: var(--text-muted); }
+
+/* ---------- Ad slots ---------- */
+.ad-slot {
+  border: 1px dashed var(--border);
+  background: var(--bg-alt);
+  color: var(--text-muted);
+  text-align: center;
+  padding: 1rem;
+  border-radius: 6px;
+  font-size: .8rem;
+  margin: 1.6rem 0;
+}
+
+/* ---------- Article layout ---------- */
+.article-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1rem;
+  font-size: .85rem;
+  color: var(--text-muted);
+  margin-bottom: 1.5rem;
+}
+.article-body h2 { margin-top: 2rem; }
+.toc {
+  background: var(--bg-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem 1.3rem;
+  margin: 1.5rem 0 2rem;
+  font-size: .92rem;
+}
+.toc h2 { border: none; margin: 0 0 .5rem; font-size: 1rem; text-transform: uppercase; letter-spacing: .04em; }
+.toc ol { margin: 0; padding-left: 1.2rem; }
+
+.author-box {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.2rem;
+  margin-top: 2.5rem;
+}
+.author-box .avatar {
+  width: 56px; height: 56px; border-radius: 50%;
+  background: var(--navy); color: #fff; flex: none;
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 700; font-family: var(--font-head);
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  background: var(--navy);
+  color: #cfd3e2;
+  padding: 2.5rem 0 1.5rem;
+  margin-top: 3rem;
+  font-size: .9rem;
+}
+.site-footer a { color: #fff; }
+.footer-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: 1fr;
+}
+@media (min-width: 700px) { .footer-grid { grid-template-columns: repeat(4, 1fr); } }
+.footer-grid h4 { color: #fff; font-family: var(--font-body); font-size: .85rem; text-transform: uppercase; letter-spacing: .05em; margin: 0 0 .7rem; }
+.footer-grid ul { list-style: none; margin: 0; padding: 0; }
+.footer-grid li { margin-bottom: .4rem; }
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,.12);
+  margin-top: 2rem;
+  padding-top: 1.2rem;
+  font-size: .8rem;
+  color: #9aa0b6;
+}
+
+/* ---------- Tool (calculadora) ---------- */
+.tool-box {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  background: var(--bg-alt);
+}
+.tool-box label { display: block; font-weight: 600; margin: .9rem 0 .3rem; font-size: .92rem; }
+.tool-box select, .tool-box input {
+  width: 100%;
+  padding: .6rem .7rem;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  font-size: 1rem;
+}
+.tool-result {
+  margin-top: 1.3rem;
+  padding: 1rem 1.2rem;
+  border-radius: 8px;
+  background: #fff;
+  border: 1px solid var(--border);
+  font-weight: 600;
+}
+.tool-result.ok { border-color: #1e8e5a; color: #146641; background: #eafaf1; }
+.tool-result.fail { border-color: #b3261e; color: #8c1d17; background: #fdeceb; }
+
+</style>
+
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a class="logo" href="../index.html">Opo<span>Física</span></a>
+    <button class="nav-toggle" onclick="document.getElementById('mainNav').classList.toggle('open')" aria-label="Abrir menú">☰ Menú</button>
+    <nav class="main-nav" id="mainNav">
+      <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="../policia-nacional/index.html">Policía Nacional</a></li><li><a href="../guardia-civil/index.html">Guardia Civil</a></li><li><a href="../policia-local/index.html">Policía Local</a></li><li><a href="../bomberos/index.html">Bomberos</a></li><li><a href="../preparacion-fisica/index.html" aria-current="page">Preparación física</a></li><li><a href="../psicotecnicos/index.html">Psicotécnicos</a></li><li><a href="../academias/index.html">Academias</a></li><li><a href="../herramientas/calculadora-baremos.html">Herramientas</a></li>
+        <li><a href="../blog/index.html">Blog</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+
+<section class="hero">
+  <div class="container">
+    <nav class="breadcrumbs" style="color:#d9dcea"><a href="../index.html" style="color:#d9dcea">Inicio</a> / Preparación física</nav>
+    <h1>Preparación física</h1>
+    <p class="lead">Planifica tu preparación física para el examen: plan de 12 semanas, técnica por ejercicio y herramientas para medir tu progreso.</p>
+  </div>
+</section>
+<section class="block">
+  <div class="container">
+    <div class="grid cols-3"><a class="card" href="plan-entrenamiento-12-semanas.html"><span class="tag">Pilar</span><h3>Plan de 12 semanas</h3><p>Progresión por bloques hasta el examen.</p></a><a class="card" href="../herramientas/calculadora-baremos.html"><span class="tag">Herramienta</span><h3>Calculadora de baremos</h3><p>Comprueba si tu marca cumple el mínimo.</p></a><a class="card" href="../policia-nacional/pruebas-fisicas.html"><span class="tag">Pilar</span><h3>Marcas exactas por prueba</h3><p>Circuito, dominadas y carrera de resistencia.</p></a></div>
+  </div>
+</section>
+
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>OpoFísica</h4>
+        <p style="color:#cfd3e2">Preparación para oposiciones a Policía Nacional, Guardia Civil, Policía Local y Bomberos: requisitos, físico, psicotécnicos y recursos verificados.</p>
+      </div>
+      <div>
+        <h4>Cuerpos</h4>
+        <ul>
+          <li><a href="../policia-nacional/index.html">Policía Nacional</a></li>
+          <li><a href="../guardia-civil/index.html">Guardia Civil</a></li>
+          <li><a href="../policia-local/index.html">Policía Local</a></li>
+          <li><a href="../bomberos/index.html">Bomberos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Preparación</h4>
+        <ul>
+          <li><a href="../preparacion-fisica/index.html">Preparación física</a></li>
+          <li><a href="../psicotecnicos/index.html">Psicotécnicos</a></li>
+          <li><a href="../academias/index.html">Academias</a></li>
+          <li><a href="../herramientas/calculadora-baremos.html">Calculadora de baremos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Sitio</h4>
+        <ul>
+          <li><a href="../sobre-nosotros.html">Sobre nosotros</a></li>
+          <li><a href="../blog/index.html">Blog / convocatorias</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 OpoFísica. Contenido informativo, no oficial. Verifica siempre requisitos y plazos en el BOE o boletín autonómico correspondiente antes de presentar tu solicitud.
+      &nbsp;·&nbsp;<a href="../aviso-legal.html">Aviso legal</a>
+      &nbsp;·&nbsp;<a href="../privacidad.html">Privacidad</a>
+      &nbsp;·&nbsp;<a href="../cookies.html">Cookies</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
